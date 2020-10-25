@@ -15,7 +15,7 @@ Primero hay que habilitar I2C desde la configuración de la RPi, ejecutando
 
 ```sh
 sudo apt-get install build-essential python-dev python-smbus python-pip
-sudo pip3 install adafruit-circuitpython-ads1x15
+sudo pip3 install adafruit-circuitpython-ads1x15 RPIi.GPIO
 ```
 
 Se puede probar con el script de Python de ejemplo que probee adafruit:
